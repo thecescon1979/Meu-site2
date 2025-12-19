@@ -1,0 +1,5 @@
+{
+  "name": "Radar de Ofertas Premium",
+  "description": "A real-time monitoring dashboard for high-value flight and cruise deals, filtering for discounts greater than 50%.",
+  "requestFramePermissions": []
+}
